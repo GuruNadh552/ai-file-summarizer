@@ -1,0 +1,8 @@
+body{margin:0;background:#eef2f6;color:#14233b;font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+main{max-width:52rem;margin:auto;padding:1.5rem}
+label{display:block;font-weight:600;margin-bottom:1rem}
+input,textarea{display:block;box-sizing:border-box;width:100%;margin-top:.3rem;padding:.6rem;font:inherit;background:#fff;border:1px solid #9aa9bd}
+button{font:inherit;padding:.5rem 1.2rem;background:#14233b;color:#fff;border:0;border-radius:4px}
+button:disabled{opacity:.45}
+article{background:#fff;padding:.1rem 1rem;margin-bottom:.6rem;overflow-wrap:anywhere}
+mark{background:#ffe866}small,cite{color:#52627a}.bad{color:#a11d33}
