@@ -1,0 +1,5 @@
+Company name: Northwind Sample Ltd
+Registered address: 12 Example Road
+Licence number: LIC-1001
+Annual revenue: 500000
+Contact email: hello@example.com
